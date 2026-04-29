@@ -1,0 +1,320 @@
+body{margin-top:20px;
+background-color:#eee;
+}
+.project-list-table {
+    border-collapse: separate;
+    border-spacing: 0 12px
+}
+
+.project-list-table tr {
+    background-color: #fff
+}
+
+.table-nowrap td, .table-nowrap th {
+    white-space: nowrap;
+}
+.table-borderless>:not(caption)>*>* {
+    border-bottom-width: 0;
+}
+.table>:not(caption)>*>* {
+    padding: 0.75rem 0.75rem;
+    background-color: var(--bs-table-bg);
+    border-bottom-width: 1px;
+    box-shadow: inset 0 0 0 9999px var(--bs-table-accent-bg);
+}
+
+.avatar-sm {
+    height: 2rem;
+    width: 2rem;
+}
+.rounded-circle {
+    border-radius: 50%!important;
+}
+.me-2 {
+    margin-right: 0.5rem!important;
+}
+img, svg {
+    vertical-align: middle;
+}
+
+a {
+    color: #3b76e1;
+    text-decoration: none;
+}
+
+.badge-soft-danger {
+    color: #f56e6e !important;
+    background-color: rgba(245,110,110,.1);
+}
+.badge-soft-success {
+    color: #63ad6f !important;
+    background-color: rgba(99,173,111,.1);
+}
+
+.badge-soft-primary {
+    color: #3b76e1 !important;
+    background-color: rgba(59,118,225,.1);
+}
+
+.badge-soft-info {
+    color: #57c9eb !important;
+    background-color: rgba(87,201,235,.1);
+}
+
+.avatar-title {
+    align-items: center;
+    background-color: #3b76e1;
+    color: #fff;
+    display: flex;
+    font-weight: 500;
+    height: 100%;
+    justify-content: center;
+    width: 100%;
+}
+.bg-soft-primary {
+    background-color: rgba(59,118,225,.25)!important;
+}
+.notice {
+    padding: 15px;
+    background-color: #fafafa;
+    border-left: 6px solid #7f7f84;
+    margin-bottom: 10px;
+    -webkit-box-shadow: 0 5px 8px -6px rgba(0,0,0,.2);
+       -moz-box-shadow: 0 5px 8px -6px rgba(0,0,0,.2);
+            box-shadow: 0 5px 8px -6px rgba(0,0,0,.2);
+}
+.notice-sm {
+    padding: 10px;
+    font-size: 80%;
+}
+.notice-lg {
+    padding: 35px;
+    font-size: large;
+}
+.notice-success {
+    border-color: #80D651;
+}
+.notice-success>strong {
+    color: #80D651;
+}
+.notice-info {
+    border-color: #45ABCD;
+}
+.notice-info>strong {
+    color: #45ABCD;
+}
+.notice-warning {
+    border-color: #FEAF20;
+}
+.notice-warning>strong {
+    color: #FEAF20;
+}
+.notice-danger {
+    border-color: #d73814;
+}
+.notice-danger>strong {
+    color: #d73814;
+}
+/* =========================================
+   Custom Styles สำหรับปรับปรุง UI จาก HTML เดิม
+   ========================================= */
+
+/* 1. ปรับพื้นหลังและฟอนต์หลัก */
+body {
+    background-color: #f4f7fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 30px;
+    color: #333;
+}
+
+/* 2. ปรับกล่องข้อความแจ้งเตือน (Notice) */
+.notice {
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    font-size: 15px;
+}
+.notice-success {
+    background-color: #d4edda;
+    border-left: 5px solid #28a745;
+    color: #155724;
+}
+.notice-warning {
+    background-color: #fff3cd;
+    border-left: 5px solid #ffc107;
+    color: #856404;
+}
+
+/* 3. ปุ่มเปิด Modal (ปุ่ม Add) */
+button[data-bs-target="#AddModal"] {
+    margin-bottom: 20px;
+    border-radius: 8px;
+    padding: 10px 24px;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(13, 110, 253, 0.2);
+    transition: all 0.3s ease;
+}
+button[data-bs-target="#AddModal"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(13, 110, 253, 0.3);
+}
+
+/* 4. ฟอร์มค้นหา (Search Form) */
+form[action=""] {
+    margin-bottom: 25px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+form[action=""] input[name="search"] {
+    padding: 10px 15px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 350px;
+    font-size: 15px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+form[action=""] input[name="search"]:focus {
+    border-color: #86b7fe;
+    outline: none;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+form[action=""] button[type="submit"] {
+    padding: 10px 20px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+form[action=""] button[type="submit"]:hover {
+    background-color: #5a6268;
+}
+
+/* 5. ฟอร์มตารางและกล่องครอบตาราง */
+form[action="./delete.php"] {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+    margin-bottom: 30px;
+}
+
+/* 6. ตกแต่งตาราง (Table) */
+.table {
+    margin-bottom: 20px;
+    vertical-align: middle;
+}
+.table thead th {
+    background-color: #f8f9fa;
+    color: #495057;
+    font-weight: 600;
+    border-bottom: 2px solid #dee2e6;
+    padding: 15px 10px;
+}
+.table tbody td {
+    padding: 15px 10px;
+    border-bottom: 1px solid #f1f3f5;
+}
+.table tbody tr {
+    transition: background-color 0.2s ease;
+}
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* 7. รูปภาพในตาราง */
+.table img {
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* 8. Checkbox ในตาราง */
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #0d6efd;
+}
+
+/* 9. ปุ่ม Edit และ Delete ในตาราง */
+.editBtn {
+    border-radius: 6px;
+    padding: 6px 16px;
+    font-size: 14px;
+}
+button[name="id"] {
+    border-radius: 6px;
+    padding: 6px 16px;
+    font-size: 14px;
+}
+
+/* 10. ปุ่ม Logout */
+a[href="./logout.php"] {
+    display: inline-block;
+    border-radius: 8px;
+    padding: 10px 25px;
+    font-weight: 500;
+    box-shadow: 0 4px 6px rgba(220, 53, 69, 0.2);
+}
+
+/* 11. Pagination (ตัวแบ่งหน้า) */
+nav {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+.pagination {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+.pagination .page-item a {
+    color: #0d6efd;
+    padding: 10px 18px;
+    text-decoration: none;
+    border: 1px solid #dee2e6;
+    margin-left: -1px;
+    background-color: #fff;
+    transition: background-color 0.2s ease;
+}
+.pagination .page-item:first-child a {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+.pagination .page-item:last-child a {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+.pagination .page-item a:hover {
+    background-color: #e9ecef;
+    color: #0a58ca;
+}
+
+/* 12. Modals Styling (ปรับให้ดูนุ่มนวลขึ้น) */
+.modal-content {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.modal-header {
+    border-bottom: 1px solid #f1f3f5;
+    background-color: #f8f9fa;
+    border-radius: 12px 12px 0 0;
+}
+.modal-footer {
+    border-top: 1px solid #f1f3f5;
+}
+.form-control {
+    border-radius: 8px;
+    padding: 10px 15px;
+}
+.form-control:focus {
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+}
